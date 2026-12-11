@@ -1,0 +1,74 @@
+{
+ "qualita": {
+  "DV": 87.5,
+  "DQ": 79.5,
+  "DS": 100.0,
+  "n_DS": 68,
+  "mov_non_corretto": 14.6,
+  "mov_fdr": 0.3,
+  "guida": {
+   "DV": 73.5,
+   "DQ": 74.3,
+   "DS": 100.0,
+   "n_DS": 69
+  }
+ },
+ "contrasti": [
+  {
+   "Confronto": "Controlli: hanno visto GoT contro non l'hanno visto",
+   "Contrasto": "1 -1 0 0 0",
+   "Risultato": "1 cluster, F(3,65) = 7,37, p non corretto = 0,000252, p-FDR = 0,048",
+   "Significativo": "sì, al limite"
+  },
+  {
+   "Confronto": "Tutto il campione: hanno visto GoT contro non l'hanno visto",
+   "Contrasto": "1 -1 1 -1 0",
+   "Risultato": "nessun cluster",
+   "Significativo": "no"
+  },
+  {
+   "Confronto": "Controlli contro prosopagnosici",
+   "Contrasto": "1 1 -1 -1 0",
+   "Risultato": "almeno 12 cluster; nei cluster 6-12 letti F tra 5,18 e 6,55 e p-FDR tra 0,0448 e 0,0454; connessioni per lo più più forti nei prosopagnosici (cluster 1-5 non ancora trascritti)",
+   "Significativo": "sì, al limite"
+  },
+  {
+   "Confronto": "Interazione gruppo per familiarità",
+   "Contrasto": "1 -1 -1 1 0",
+   "Risultato": "nessun cluster",
+   "Significativo": "no"
+  }
+ ],
+ "cluster_principale": {
+  "sinistra": [
+   44,
+   87,
+   37
+  ],
+  "destra": [
+   30,
+   78,
+   76,
+   26,
+   25
+  ]
+ },
+ "misure_conn": {
+  "GlobalEfficiency": {
+   "T": -0.19,
+   "p": 0.847536
+  },
+  "LocalEfficiency": {
+   "T": 0.89,
+   "p": 0.378389
+  },
+  "ClusteringCoefficient": {
+   "T": 0.09,
+   "p": 0.930453
+  },
+  "Degree": {
+   "T": null,
+   "p": null
+  }
+ }
+}
